@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "parrilla",
+    "nombre": "Parrilla",
+    "nota": "",
+    "platos": [
+      {
+        "id": "parrilla-asado",
+        "nombre": "Asado",
+        "descripcion": "",
+        "precio": 29000,
+        "foto": "parrilla-asado.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-vacio",
+        "nombre": "Vacío",
+        "descripcion": "",
+        "precio": 32000,
+        "foto": "parrilla-vacio.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-bife-de-chorizo",
+        "nombre": "Bife de chorizo",
+        "descripcion": "",
+        "precio": 35000,
+        "foto": "parrilla-bife-de-chorizo.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-ojo-de-bife",
+        "nombre": "Ojo de bife",
+        "descripcion": "",
+        "precio": 36000,
+        "foto": "parrilla-ojo-de-bife.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-bife-mariposa",
+        "nombre": "Bife mariposa",
+        "descripcion": "",
+        "precio": 46000,
+        "foto": "parrilla-bife-mariposa.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-entrana-entera",
+        "nombre": "Entraña entera",
+        "descripcion": "",
+        "precio": 49000,
+        "foto": "parrilla-entrana-entera.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-vacio-del-medio",
+        "nombre": "Vacío del medio",
+        "descripcion": "Para compartir",
+        "precio": 50000,
+        "foto": "parrilla-vacio-del-medio.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-matambre-tiernizado",
+        "nombre": "Matambre tiernizado",
+        "descripcion": "",
+        "precio": 28000,
+        "foto": "parrilla-matambre-tiernizado.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-salmon-grille",
+        "nombre": "Salmón grillé",
+        "descripcion": "A la parrilla",
+        "precio": 32000,
+        "foto": "parrilla-salmon-grille.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "parrilla-pechuga-grille",
+        "nombre": "Pechuga grillé",
+        "descripcion": "A las brasas",
+        "precio": 20000,
+        "foto": "parrilla-pechuga-grille.webp",
+        "disponible": true
+      },
+      {
+        "id": "parrilla-matambrito-de-cerdo",
+        "nombre": "Matambrito de cerdo",
+        "descripcion": "A las brasas",
+        "precio": 28000,
+        "foto": "parrilla-matambrito-de-cerdo.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "tablitas",
+    "nombre": "Tablitas para compartir",
+    "nota": "Todas salen con papas fritas.",
+    "platos": [
+      {
+        "id": "tablitas-tablita-tres-cortes",
+        "nombre": "Tablita tres cortes",
+        "descripcion": "Asado, vacío y matambre tiernizado",
+        "precio": 62000,
+        "foto": "tablitas-tablita-tres-cortes.webp",
+        "disponible": true
+      },
+      {
+        "id": "tablitas-tablita-parrillera",
+        "nombre": "Tablita parrillera",
+        "descripcion": "Asado, chorizo, morcilla y provoleta",
+        "precio": 62000,
+        "foto": "tablitas-tablita-parrillera.webp",
+        "disponible": true
+      },
+      {
+        "id": "tablitas-tablita-de-achuras",
+        "nombre": "Tablita de achuras",
+        "descripcion": "Chorizo, morcilla, riñón, chinchulín y mollejas",
+        "precio": 60000,
+        "foto": "tablitas-tablita-de-achuras.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "achuras",
+    "nombre": "Achuras",
+    "nota": "",
+    "platos": [
+      {
+        "id": "achuras-chorizo-o-morcilla",
+        "nombre": "Chorizo o morcilla",
+        "descripcion": "Por unidad. Aclarale cuál querés en el pedido",
+        "precio": 6000,
+        "foto": "achuras-chorizo-o-morcilla.webp",
+        "disponible": true
+      },
+      {
+        "id": "achuras-chinchulin",
+        "nombre": "Chinchulín",
+        "descripcion": "",
+        "precio": 13000,
+        "foto": "achuras-chinchulin.webp",
+        "disponible": true
+      },
+      {
+        "id": "achuras-rinoncitos",
+        "nombre": "Riñoncitos",
+        "descripcion": "Con provenzal",
+        "precio": 13000,
+        "foto": "achuras-rinoncitos.webp",
+        "disponible": true
+      },
+      {
+        "id": "achuras-mollejas",
+        "nombre": "Mollejas",
+        "descripcion": "",
+        "precio": 41000,
+        "foto": "achuras-mollejas.webp",
+        "disponible": true
+      },
+      {
+        "id": "achuras-salchicha-parrillera",
+        "nombre": "Salchicha parrillera",
+        "descripcion": "",
+        "precio": 9000,
+        "foto": "achuras-salchicha-parrillera.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "entradas",
+    "nombre": "Entradas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "entradas-mozzarella-milanesa",
+        "nombre": "Mozzarella milanesa",
+        "descripcion": "",
+        "precio": 14000,
+        "foto": "entradas-mozzarella-milanesa.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-berenjenas-al-escabeche",
+        "nombre": "Berenjenas al escabeche",
+        "descripcion": "",
+        "precio": 8000,
+        "foto": "entradas-berenjenas-al-escabeche.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-rabas-a-la-romana",
+        "nombre": "Rabas a la romana",
+        "descripcion": "",
+        "precio": 24000,
+        "foto": "entradas-rabas-a-la-romana.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-rabas-a-la-provenzal",
+        "nombre": "Rabas a la provenzal",
+        "descripcion": "",
+        "precio": 25000,
+        "foto": "entradas-rabas-a-la-provenzal.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-con-oregano-y-oliva",
+        "nombre": "Provoleta con orégano y oliva",
+        "descripcion": "",
+        "precio": 14000,
+        "foto": "entradas-provoleta-con-oregano-y-oliva.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-rellena-luana-rocca",
+        "nombre": "Provoleta rellena Luana Rocca",
+        "descripcion": "Jamón, tomate y albahaca",
+        "precio": 17000,
+        "foto": "entradas-provoleta-rellena-luana-rocca.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-pequena-flor",
+        "nombre": "Provoleta Pequeña Flor",
+        "descripcion": "Rúcula, tomate cubeteado, aceitunas y parmesano",
+        "precio": 17000,
+        "foto": "entradas-provoleta-pequena-flor.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-bocadillos-de-verdura",
+        "nombre": "Bocadillos de verdura",
+        "descripcion": "",
+        "precio": 14000,
+        "foto": "entradas-bocadillos-de-verdura.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-rellena-belu",
+        "nombre": "Provoleta rellena Belu",
+        "descripcion": "Cebolla caramelizada, roquefort y jamón",
+        "precio": 17000,
+        "foto": "entradas-provoleta-rellena-belu.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-mediterranea",
+        "nombre": "Provoleta mediterránea",
+        "descripcion": "Tomates secos, rúcula y aceituna negra",
+        "precio": 17000,
+        "foto": "entradas-provoleta-mediterranea.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-danubio",
+        "nombre": "Provoleta Danubio",
+        "descripcion": "Tomates cherry, jamón y pesto de rúcula",
+        "precio": 17000,
+        "foto": "entradas-provoleta-danubio.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-empanada-de-carne-cortada-a-cuchillo",
+        "nombre": "Empanada de carne cortada a cuchillo",
+        "descripcion": "Por unidad",
+        "precio": 4000,
+        "foto": "entradas-empanada-de-carne-cortada-a-cuchillo.webp",
+        "disponible": true
+      },
+      {
+        "id": "entradas-provoleta-criolla",
+        "nombre": "Provoleta criolla",
+        "descripcion": "Salchicha parrillera, morrones asados y provoleta",
+        "precio": 20000,
+        "foto": "entradas-provoleta-criolla.webp",
+        "disponible": true,
+        "recomendado": true
+      },
+      {
+        "id": "entradas-provoleta-don-javier",
+        "nombre": "Provoleta Don Javier",
+        "descripcion": "Bondiola braseada, mix de verdes y frutos secos",
+        "precio": 20000,
+        "foto": "entradas-provoleta-don-javier.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "mediodia",
+    "nombre": "Menú mediodía",
+    "nota": "De martes a viernes, excepto feriados. Incluye bebida individual y café. Solo efectivo o transferencia.",
+    "platos": [
+      {
+        "id": "mediodia-asado",
+        "nombre": "Asado",
+        "descripcion": "Con fritas, puré o ensalada mixta",
+        "precio": 23000,
+        "foto": "mediodia-asado.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "mediodia-matambrito-de-cerdo",
+        "nombre": "Matambrito de cerdo",
+        "descripcion": "Con fritas, puré o ensalada mixta",
+        "precio": 23000,
+        "foto": "mediodia-matambrito-de-cerdo.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "mediodia-bife-de-chorizo",
+        "nombre": "Bife de chorizo",
+        "descripcion": "Con fritas, puré o ensalada mixta",
+        "precio": 26000,
+        "foto": "mediodia-bife-de-chorizo.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "mediodia-milanesa-de-peceto-natural",
+        "nombre": "Milanesa de peceto natural",
+        "descripcion": "Al horno, con mozzarella, tomate y papas españolas",
+        "precio": 24000,
+        "foto": "mediodia-milanesa-de-peceto-natural.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "mediodia-fucciles-al-fierrito",
+        "nombre": "Fucciles al fierrito",
+        "descripcion": "Salsa rosa, mixta, fileto o bolognesa",
+        "precio": 22000,
+        "foto": "mediodia-fucciles-al-fierrito.webp",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "mediodia-pechuguitas-de-pollo-a-la-mostaza-y-miel",
+        "nombre": "Pechuguitas de pollo a la mostaza y miel",
+        "descripcion": "Con papas cubé",
+        "precio": 24000,
+        "foto": "mediodia-pechuguitas-de-pollo-a-la-mostaza-y-miel.webp",
+        "disponible": true,
+        "soloSalon": true
+      }
+    ]
+  },
+  {
+    "id": "milanesas",
+    "nombre": "Milanesas de peceto",
+    "nota": "",
+    "platos": [
+      {
+        "id": "milanesas-milanesa-simple",
+        "nombre": "Milanesa simple",
+        "descripcion": "Con fritas o puré",
+        "precio": 20000,
+        "foto": "milanesas-milanesa-simple.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-napolitana",
+        "nombre": "Milanesa napolitana",
+        "descripcion": "Jamón, mozzarella y fileto, con fritas",
+        "precio": 23000,
+        "foto": "milanesas-milanesa-napolitana.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-grille",
+        "nombre": "Milanesa grillé",
+        "descripcion": "Jamón cocido, rodajas de tomate, mozzarella, rúcula y fritas",
+        "precio": 23000,
+        "foto": "milanesas-milanesa-grille.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-belu",
+        "nombre": "Milanesa Belu",
+        "descripcion": "Mozzarella, roquefort, jamón, cebolla caramelizada y papas españolas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-belu.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-parrillera",
+        "nombre": "Milanesa parrillera",
+        "descripcion": "Provoleta, salsa criolla y papas fritas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-parrillera.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-toto",
+        "nombre": "Milanesa Toto",
+        "descripcion": "Cheddar, panceta y papas fritas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-toto.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-popeye",
+        "nombre": "Milanesa Popeye",
+        "descripcion": "Mozzarella, salsa blanca, espinaca, almendras y papas fritas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-popeye.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-natural",
+        "nombre": "Milanesa natural",
+        "descripcion": "Al horno, con mozzarella, tomate fresco y papas españolas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-natural.webp",
+        "disponible": true
+      },
+      {
+        "id": "milanesas-milanesa-dua-lipa",
+        "nombre": "Milanesa Dua Lipa",
+        "descripcion": "Un medallón Popeye y un medallón Toto, con fritas",
+        "precio": 24000,
+        "foto": "milanesas-milanesa-dua-lipa.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "supremas",
+    "nombre": "Supremas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "supremas-suprema-simple",
+        "nombre": "Suprema simple",
+        "descripcion": "Con fritas o puré",
+        "precio": 21000,
+        "foto": "supremas-suprema-simple.webp",
+        "disponible": true
+      },
+      {
+        "id": "supremas-suprema-napolitana",
+        "nombre": "Suprema napolitana",
+        "descripcion": "Jamón, mozzarella y fileto, con fritas",
+        "precio": 24000,
+        "foto": "supremas-suprema-napolitana.webp",
+        "disponible": true
+      },
+      {
+        "id": "supremas-suprema-grille",
+        "nombre": "Suprema grillé",
+        "descripcion": "Jamón cocido, mozzarella, rodajas de tomate, rúcula y fritas",
+        "precio": 24000,
+        "foto": "supremas-suprema-grille.webp",
+        "disponible": true
+      },
+      {
+        "id": "supremas-suprema-con-crema-de-quesos-y-champignones",
+        "nombre": "Suprema con crema de quesos y champignones",
+        "descripcion": "Con papas cubé",
+        "precio": 26000,
+        "foto": "supremas-suprema-con-crema-de-quesos-y-champignones.webp",
+        "disponible": true
+      },
+      {
+        "id": "supremas-suprema-danubio",
+        "nombre": "Suprema Danubio",
+        "descripcion": "Mozzarella, jamón, tomate cherry y pesto, con papas fritas",
+        "precio": 26000,
+        "foto": "supremas-suprema-danubio.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "pechuguitas",
+    "nombre": "Pechuguitas de pollo",
+    "nota": "",
+    "platos": [
+      {
+        "id": "pechuguitas-pechuguitas-con-salsa-de-hongos",
+        "nombre": "Pechuguitas con salsa de hongos",
+        "descripcion": "Crema, hongos, champignones y papas cubé",
+        "precio": 22000,
+        "foto": "pechuguitas-pechuguitas-con-salsa-de-hongos.webp",
+        "disponible": true
+      },
+      {
+        "id": "pechuguitas-pechuguitas-popeye",
+        "nombre": "Pechuguitas Popeye",
+        "descripcion": "Crema, espinaca, champignones, parmesano y papas cubé",
+        "precio": 22000,
+        "foto": "pechuguitas-pechuguitas-popeye.webp",
+        "disponible": true
+      },
+      {
+        "id": "pechuguitas-pechuguitas-con-crema-de-verdeo",
+        "nombre": "Pechuguitas con crema de verdeo",
+        "descripcion": "Con papas cubé",
+        "precio": 22000,
+        "foto": "pechuguitas-pechuguitas-con-crema-de-verdeo.webp",
+        "disponible": true
+      },
+      {
+        "id": "pechuguitas-pechuguitas-con-crema-de-rucula-y-almendras",
+        "nombre": "Pechuguitas con crema de rúcula y almendras",
+        "descripcion": "Con papas cubé",
+        "precio": 22000,
+        "foto": "pechuguitas-pechuguitas-con-crema-de-rucula-y-almendras.webp",
+        "disponible": true
+      },
+      {
+        "id": "pechuguitas-pechuguitas-con-crema-de-esparragos-y-jamon",
+        "nombre": "Pechuguitas con crema de espárragos y jamón",
+        "descripcion": "Con papas cubé",
+        "precio": 24000,
+        "foto": "pechuguitas-pechuguitas-con-crema-de-esparragos-y-jamon.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "cerdo",
+    "nombre": "Cerdo",
+    "nota": "",
+    "platos": [
+      {
+        "id": "cerdo-matambrito-de-cerdo-con-crema-de-queso-azul",
+        "nombre": "Matambrito de cerdo con crema de queso azul",
+        "descripcion": "Con batatas fritas",
+        "precio": 29000,
+        "foto": "cerdo-matambrito-de-cerdo-con-crema-de-queso-azul.webp",
+        "disponible": true
+      },
+      {
+        "id": "cerdo-medallones-de-bondiola-con-mostaza-y-miel",
+        "nombre": "Medallones de bondiola con mostaza y miel",
+        "descripcion": "Con papas españolas",
+        "precio": 24000,
+        "foto": "cerdo-medallones-de-bondiola-con-mostaza-y-miel.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "coleccion",
+    "nombre": "De nuestra colección",
+    "nota": "",
+    "platos": [
+      {
+        "id": "coleccion-bifecitos-de-lomo-lenadora",
+        "nombre": "Bifecitos de lomo Leñadora",
+        "descripcion": "Crema, panceta, champignones y papas cubé",
+        "precio": 30000,
+        "foto": "coleccion-bifecitos-de-lomo-lenadora.webp",
+        "disponible": true
+      },
+      {
+        "id": "coleccion-bifecitos-de-lomo-rey-del-bosque",
+        "nombre": "Bifecitos de lomo Rey del Bosque",
+        "descripcion": "Marsala, hongos de pino, verdeo y papas cubé",
+        "precio": 30000,
+        "foto": "coleccion-bifecitos-de-lomo-rey-del-bosque.webp",
+        "disponible": true
+      },
+      {
+        "id": "coleccion-mollejas-salteadas-al-verdeo",
+        "nombre": "Mollejas salteadas al verdeo",
+        "descripcion": "",
+        "precio": 44000,
+        "foto": "coleccion-mollejas-salteadas-al-verdeo.webp",
+        "disponible": true
+      },
+      {
+        "id": "coleccion-matambre-tiernizado-a-la-pizza",
+        "nombre": "Matambre tiernizado a la pizza",
+        "descripcion": "",
+        "precio": 30000,
+        "foto": "coleccion-matambre-tiernizado-a-la-pizza.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "pescados",
+    "nombre": "Pescados",
+    "nota": "",
+    "platos": [
+      {
+        "id": "pescados-salmon-rosado-mediterraneo",
+        "nombre": "Salmón rosado mediterráneo",
+        "descripcion": "Tomate, albahaca, ajo y salsa demi glace, con papas cubé",
+        "precio": 38000,
+        "foto": "pescados-salmon-rosado-mediterraneo.webp",
+        "disponible": true
+      },
+      {
+        "id": "pescados-salmon-rosado-con-crema-de-hongos-y-champignones",
+        "nombre": "Salmón rosado con crema de hongos y champignones",
+        "descripcion": "Con papas cubé",
+        "precio": 38000,
+        "foto": "pescados-salmon-rosado-con-crema-de-hongos-y-champignones.webp",
+        "disponible": true
+      },
+      {
+        "id": "pescados-filet-de-merluza",
+        "nombre": "Filet de merluza",
+        "descripcion": "Con puré de papas",
+        "precio": 18000,
+        "foto": "pescados-filet-de-merluza.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "pastas",
+    "nombre": "Pastas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "pastas-raviolones-de-lomo-braseado",
+        "nombre": "Raviolones de lomo braseado",
+        "descripcion": "Salsa de hongos y champignones",
+        "precio": 19000,
+        "foto": "pastas-raviolones-de-lomo-braseado.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-fucciles-al-fierrito-scarparo",
+        "nombre": "Fucciles al fierrito scarparo",
+        "descripcion": "Rosa, verdeo, pesto y panceta",
+        "precio": 18000,
+        "foto": "pastas-fucciles-al-fierrito-scarparo.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-sorrentinos-de-jamon-y-mozzarella-baviera",
+        "nombre": "Sorrentinos de jamón y mozzarella Baviera",
+        "descripcion": "Crema de hongos y champignones",
+        "precio": 20000,
+        "foto": "pastas-sorrentinos-de-jamon-y-mozzarella-baviera.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-ravioles-de-verdura-con-salsa-mixta",
+        "nombre": "Ravioles de verdura con salsa mixta",
+        "descripcion": "Fileto y bechamel",
+        "precio": 16000,
+        "foto": "pastas-ravioles-de-verdura-con-salsa-mixta.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-fucciles-al-fierrito-bolognesa",
+        "nombre": "Fucciles al fierrito bolognesa",
+        "descripcion": "",
+        "precio": 17000,
+        "foto": "pastas-fucciles-al-fierrito-bolognesa.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-sorrentinos-de-jamon-y-mozzarella-scarparo",
+        "nombre": "Sorrentinos de jamón y mozzarella scarparo",
+        "descripcion": "Verdeo, pesto, rosa y panceta",
+        "precio": 20000,
+        "foto": "pastas-sorrentinos-de-jamon-y-mozzarella-scarparo.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-fucciles-al-fierrito-con-crema-de-hongos",
+        "nombre": "Fucciles al fierrito con crema de hongos",
+        "descripcion": "",
+        "precio": 18000,
+        "foto": "pastas-fucciles-al-fierrito-con-crema-de-hongos.webp",
+        "disponible": true
+      },
+      {
+        "id": "pastas-ravioles-de-verdura-y-ricota-bolognesa",
+        "nombre": "Ravioles de verdura y ricota bolognesa",
+        "descripcion": "",
+        "precio": 17000,
+        "foto": "pastas-ravioles-de-verdura-y-ricota-bolognesa.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "noquis",
+    "nombre": "Ñoquis del 29",
+    "nota": "",
+    "platos": [
+      {
+        "id": "noquis-noquis-rellenos-bolognesa",
+        "nombre": "Ñoquis rellenos bolognesa",
+        "descripcion": "",
+        "precio": 18000,
+        "foto": "noquis-noquis-rellenos-bolognesa.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-de-papa-con-salsa-mixta",
+        "nombre": "Ñoquis de papa con salsa mixta",
+        "descripcion": "Fileto y bechamel",
+        "precio": 13000,
+        "foto": "noquis-noquis-de-papa-con-salsa-mixta.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-de-papa-con-salsa-rosa",
+        "nombre": "Ñoquis de papa con salsa rosa",
+        "descripcion": "Fileto y crema",
+        "precio": 14000,
+        "foto": "noquis-noquis-de-papa-con-salsa-rosa.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-de-papa-bolognesa",
+        "nombre": "Ñoquis de papa bolognesa",
+        "descripcion": "",
+        "precio": 14000,
+        "foto": "noquis-noquis-de-papa-bolognesa.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-rellenos-scarparo",
+        "nombre": "Ñoquis rellenos scarparo",
+        "descripcion": "Rosa, verdeo, pesto y panceta",
+        "precio": 18000,
+        "foto": "noquis-noquis-rellenos-scarparo.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-de-cabutia-rellenos-con-espinaca-y-almendras",
+        "nombre": "Ñoquis de cabutia rellenos con espinaca y almendras",
+        "descripcion": "Crema de espinaca y almendras",
+        "precio": 18000,
+        "foto": "noquis-noquis-de-cabutia-rellenos-con-espinaca-y-almendras.webp",
+        "disponible": true
+      },
+      {
+        "id": "noquis-noquis-de-cabutia-rellenos-verona",
+        "nombre": "Ñoquis de cabutia rellenos Verona",
+        "descripcion": "Crema, tiritas de lomo, verdeo y hongos",
+        "precio": 18000,
+        "foto": "noquis-noquis-de-cabutia-rellenos-verona.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "risottos",
+    "nombre": "Risottos",
+    "nota": "",
+    "platos": [
+      {
+        "id": "risottos-risotto-de-cabutia-y-queso-azul",
+        "nombre": "Risotto de cabutia y queso azul",
+        "descripcion": "",
+        "precio": 19000,
+        "foto": "risottos-risotto-de-cabutia-y-queso-azul.webp",
+        "disponible": true
+      },
+      {
+        "id": "risottos-risotto-de-espinaca",
+        "nombre": "Risotto de espinaca",
+        "descripcion": "Espinaca, hongos, parmesano y crema",
+        "precio": 19000,
+        "foto": "risottos-risotto-de-espinaca.webp",
+        "disponible": true
+      },
+      {
+        "id": "risottos-risotto-de-pollo",
+        "nombre": "Risotto de pollo",
+        "descripcion": "Pollo, champignon, arvejas, crema, mozzarella y arroz azafranado",
+        "precio": 19000,
+        "foto": "risottos-risotto-de-pollo.webp",
+        "disponible": true
+      },
+      {
+        "id": "risottos-risotto-de-lomo",
+        "nombre": "Risotto de lomo",
+        "descripcion": "Crema, tiritas de lomo, hongos, hierbas y verdeo",
+        "precio": 19000,
+        "foto": "risottos-risotto-de-lomo.webp",
+        "disponible": true
+      },
+      {
+        "id": "risottos-risotto-de-langostinos",
+        "nombre": "Risotto de langostinos",
+        "descripcion": "Langostinos, tomate, crema, parmesano, arvejas y arroz azafranado",
+        "precio": 30000,
+        "foto": "risottos-risotto-de-langostinos.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "ensaladas",
+    "nombre": "Ensaladas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "ensaladas-mixta-tres-sabores",
+        "nombre": "Mixta (tres sabores)",
+        "descripcion": "A elección: lechuga, tomate, zanahoria, rúcula, radicheta o cebolla",
+        "precio": 9000,
+        "foto": "ensaladas-mixta-tres-sabores.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-fresca",
+        "nombre": "Fresca",
+        "descripcion": "Rúcula y parmesano",
+        "precio": 10000,
+        "foto": "ensaladas-fresca.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-pequena-flor",
+        "nombre": "Pequeña Flor",
+        "descripcion": "Rúcula, tomate, huevo duro, aceitunas y parmesano",
+        "precio": 15000,
+        "foto": "ensaladas-pequena-flor.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-ona",
+        "nombre": "Ona",
+        "descripcion": "Rúcula, tomates secos y parmesano",
+        "precio": 15000,
+        "foto": "ensaladas-ona.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-mercedes",
+        "nombre": "Mercedes",
+        "descripcion": "Rúcula, roquefort, nueces, tomate y cebolla morada",
+        "precio": 16000,
+        "foto": "ensaladas-mercedes.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-capresse",
+        "nombre": "Capresse",
+        "descripcion": "Mozzarella, aceitunas, albahaca y tomate",
+        "precio": 16000,
+        "foto": "ensaladas-capresse.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-adicional-de-huevo-duro",
+        "nombre": "Adicional de huevo duro",
+        "descripcion": "",
+        "precio": 1500,
+        "foto": "ensaladas-adicional-de-huevo-duro.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-adicional-de-parmesano",
+        "nombre": "Adicional de parmesano",
+        "descripcion": "",
+        "precio": 1500,
+        "foto": "ensaladas-adicional-de-parmesano.webp",
+        "disponible": true
+      },
+      {
+        "id": "ensaladas-guadalupe",
+        "nombre": "Guadalupe",
+        "descripcion": "Rúcula, tomates cherry, parmesano y almendra tostada",
+        "precio": 17000,
+        "foto": "ensaladas-guadalupe.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "guarniciones",
+    "nombre": "Guarniciones",
+    "nota": "",
+    "platos": [
+      {
+        "id": "guarniciones-papas-fritas",
+        "nombre": "Papas fritas",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "guarniciones-papas-fritas.webp",
+        "disponible": true
+      },
+      {
+        "id": "guarniciones-papas-fritas-a-la-provenzal",
+        "nombre": "Papas fritas a la provenzal",
+        "descripcion": "",
+        "precio": 11000,
+        "foto": "guarniciones-papas-fritas-a-la-provenzal.webp",
+        "disponible": true
+      },
+      {
+        "id": "guarniciones-papas-espanolas",
+        "nombre": "Papas españolas",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "guarniciones-papas-espanolas.webp",
+        "disponible": true
+      },
+      {
+        "id": "guarniciones-batatas-fritas",
+        "nombre": "Batatas fritas",
+        "descripcion": "",
+        "precio": 11000,
+        "foto": "guarniciones-batatas-fritas.webp",
+        "disponible": true
+      },
+      {
+        "id": "guarniciones-pure-de-papas",
+        "nombre": "Puré de papas",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "guarniciones-pure-de-papas.webp",
+        "disponible": true
+      },
+      {
+        "id": "guarniciones-pure-mixto",
+        "nombre": "Puré mixto",
+        "descripcion": "Papa y calabaza",
+        "precio": 10000,
+        "foto": "guarniciones-pure-mixto.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "postres",
+    "nombre": "Postres",
+    "nota": "",
+    "platos": [
+      {
+        "id": "postres-tiramisu",
+        "nombre": "Tiramisú",
+        "descripcion": "Casero",
+        "precio": 10000,
+        "foto": "postres-tiramisu.webp",
+        "disponible": true
+      },
+      {
+        "id": "postres-mousse-de-chocolate",
+        "nombre": "Mousse de chocolate",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "postres-mousse-de-chocolate.webp",
+        "disponible": true
+      },
+      {
+        "id": "postres-flan-casero",
+        "nombre": "Flan casero",
+        "descripcion": "",
+        "precio": 7000,
+        "foto": "postres-flan-casero.webp",
+        "disponible": true
+      },
+      {
+        "id": "postres-adicional-de-dulce-de-leche-o-crema",
+        "nombre": "Adicional de dulce de leche o crema",
+        "descripcion": "",
+        "precio": 1500,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "postres-servicio-de-postre",
+        "nombre": "Servicio de postre",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "postres-volcan-duo",
+        "nombre": "Volcán dúo",
+        "descripcion": "De dulce de leche y chocolate, con helado de vainilla, galletitas Oreo trituradas y frutos rojos. Por Ezequiel",
+        "precio": 12000,
+        "foto": "postres-volcan-duo.webp",
+        "disponible": true
+      },
+      {
+        "id": "postres-volcan-de-chocolate",
+        "nombre": "Volcán de chocolate",
+        "descripcion": "Con helado de vainilla y salsa de frutos rojos",
+        "precio": 12000,
+        "foto": "postres-volcan-de-chocolate.webp",
+        "disponible": true
+      },
+      {
+        "id": "postres-blancanieves",
+        "nombre": "Blancanieves",
+        "descripcion": "Frutillas, crema, helado de americana y salsa de frutos rojos",
+        "precio": 12000,
+        "foto": "postres-blancanieves.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "copas",
+    "nombre": "Copas heladas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "copas-dulce-primavera",
+        "nombre": "Dulce Primavera",
+        "descripcion": "Mousse de chocolate, helado de pistacho y salsa de frutos rojos",
+        "precio": 12000,
+        "foto": "copas-dulce-primavera.webp",
+        "disponible": true
+      },
+      {
+        "id": "copas-uno-uno",
+        "nombre": "Uno + uno",
+        "descripcion": "Mousse, helado de americana, dulce de leche y nueces",
+        "precio": 10000,
+        "foto": "copas-uno-uno.webp",
+        "disponible": true
+      },
+      {
+        "id": "copas-ron-ron",
+        "nombre": "Ron-Ron",
+        "descripcion": "Mousse, helado de dulce de leche, merengue y nueces",
+        "precio": 10000,
+        "foto": "copas-ron-ron.webp",
+        "disponible": true
+      },
+      {
+        "id": "copas-tentacion",
+        "nombre": "Tentación",
+        "descripcion": "Crema, helado de dulce de leche, Oreo y dulce de leche",
+        "precio": 10000,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "copas-helado-de-1-bocha",
+        "nombre": "Helado de 1 bocha",
+        "descripcion": "Chocolate, dulce de leche o americana",
+        "precio": 5000,
+        "foto": "copas-helado-de-1-bocha.webp",
+        "disponible": true
+      },
+      {
+        "id": "copas-helado-de-2-bochas",
+        "nombre": "Helado de 2 bochas",
+        "descripcion": "Chocolate, dulce de leche o americana",
+        "precio": 7000,
+        "foto": "copas-helado-de-2-bochas.webp",
+        "disponible": true
+      },
+      {
+        "id": "copas-postre-indio",
+        "nombre": "Postre Indio",
+        "descripcion": "Charlotte, helado de chocolate, crema y cerezas",
+        "precio": 10000,
+        "foto": "copas-postre-indio.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "vinos-premium",
+    "nombre": "Vinos premium",
+    "nota": "",
+    "platos": [
+      {
+        "id": "vinos-premium-san-felicien",
+        "nombre": "San Felicien",
+        "descripcion": "Malbec. Bodega Catena Zapata",
+        "precio": 26000,
+        "foto": "vinos-premium-san-felicien.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-premium-piatelli",
+        "nombre": "Piatelli",
+        "descripcion": "Malbec",
+        "precio": 26000,
+        "foto": "vinos-premium-piatelli.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-premium-dv-catena",
+        "nombre": "DV Catena",
+        "descripcion": "Cabernet Malbec. Bodega Catena Zapata",
+        "precio": 30000,
+        "foto": "vinos-premium-dv-catena.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-premium-rutini",
+        "nombre": "Rutini",
+        "descripcion": "Cabernet Malbec",
+        "precio": 30000,
+        "foto": "vinos-premium-rutini.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-premium-el-enemigo",
+        "nombre": "El Enemigo",
+        "descripcion": "Malbec. Casa Vigil",
+        "precio": 40000,
+        "foto": "vinos-premium-el-enemigo.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-premium-piatelli-single-vineyard",
+        "nombre": "Piatelli Single Vineyard",
+        "descripcion": "Malbec",
+        "precio": 40000,
+        "foto": "vinos-premium-piatelli-single-vineyard.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "vinos-intermedios",
+    "nombre": "Vinos intermedios",
+    "nota": "",
+    "platos": [
+      {
+        "id": "vinos-intermedios-gran-cordero-con-piel-de-lobo",
+        "nombre": "Gran Cordero con Piel de Lobo",
+        "descripcion": "Malbec. Bodega Mosquita Muerta",
+        "precio": 16000,
+        "foto": "vinos-intermedios-gran-cordero-con-piel-de-lobo.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-intermedios-alamos",
+        "nombre": "Álamos",
+        "descripcion": "Malbec. Bodega Catena Zapata",
+        "precio": 16000,
+        "foto": "vinos-intermedios-alamos.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-intermedios-nicasia",
+        "nombre": "Nicasia",
+        "descripcion": "Malbec o Cabernet Franc. Bodega Catena Zapata",
+        "precio": 21000,
+        "foto": "vinos-intermedios-nicasia.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-intermedios-trumpeter",
+        "nombre": "Trumpeter",
+        "descripcion": "Malbec. Bodega La Rural",
+        "precio": 21000,
+        "foto": "vinos-intermedios-trumpeter.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-intermedios-gran-nina",
+        "nombre": "Gran Nina",
+        "descripcion": "Malbec o Cabernet Franc. Bodega San Humberto",
+        "precio": 21000,
+        "foto": "vinos-intermedios-gran-nina.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "vinos-economicos",
+    "nombre": "Vinos económicos",
+    "nota": "",
+    "platos": [
+      {
+        "id": "vinos-economicos-emilia",
+        "nombre": "Emilia",
+        "descripcion": "Malbec o Chardonnay. Bodega Nieto Senetiner",
+        "precio": 13000,
+        "foto": "vinos-economicos-emilia.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-nina-gold",
+        "nombre": "Nina Gold",
+        "descripcion": "Malbec o Cabernet Franc. Bodega San Humberto",
+        "precio": 13000,
+        "foto": "vinos-economicos-nina-gold.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-septima",
+        "nombre": "Séptima",
+        "descripcion": "Malbec, Chardonnay o Rosado",
+        "precio": 13000,
+        "foto": "vinos-economicos-septima.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-cordero-con-piel-de-lobo",
+        "nombre": "Cordero con Piel de Lobo",
+        "descripcion": "Malbec. Bodega Mosquita Muerta",
+        "precio": 13000,
+        "foto": "vinos-economicos-cordero-con-piel-de-lobo.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-finca-gabriel",
+        "nombre": "Finca Gabriel",
+        "descripcion": "Roble Malbec",
+        "precio": 13000,
+        "foto": "vinos-economicos-finca-gabriel.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-ruca-malen-capitulo-uno",
+        "nombre": "Ruca Malen Capítulo Uno",
+        "descripcion": "Malbec",
+        "precio": 13000,
+        "foto": "vinos-economicos-ruca-malen-capitulo-uno.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-alto-uxmal",
+        "nombre": "Alto Uxmal",
+        "descripcion": "Malbec. Bodega Esmeralda",
+        "precio": 13000,
+        "foto": "vinos-economicos-alto-uxmal.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-trumpeter-3-8",
+        "nombre": "Trumpeter 3/8",
+        "descripcion": "Malbec. Bodega La Rural",
+        "precio": 13000,
+        "foto": "vinos-economicos-trumpeter-3-8.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-nina-gold-3-8",
+        "nombre": "Nina Gold 3/8",
+        "descripcion": "Malbec. Bodega San Humberto",
+        "precio": 12000,
+        "foto": "vinos-economicos-nina-gold-3-8.webp",
+        "disponible": true
+      },
+      {
+        "id": "vinos-economicos-cafayate",
+        "nombre": "Cafayate",
+        "descripcion": "Malbec. Bodega Etchart",
+        "precio": 13000,
+        "foto": "vinos-economicos-cafayate.webp",
+        "disponible": true,
+        "recomendado": true
+      }
+    ]
+  },
+  {
+    "id": "espumantes",
+    "nombre": "Espumantes",
+    "nota": "",
+    "platos": [
+      {
+        "id": "espumantes-norton-cosecha-especial",
+        "nombre": "Norton Cosecha Especial",
+        "descripcion": "Extra Brut",
+        "precio": 17000,
+        "foto": "espumantes-norton-cosecha-especial.webp",
+        "disponible": true
+      },
+      {
+        "id": "espumantes-maria-codorniu",
+        "nombre": "María Codorníu",
+        "descripcion": "Extra Brut",
+        "precio": 19000,
+        "foto": "espumantes-maria-codorniu.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "bebidas",
+    "nombre": "Bebidas",
+    "nota": "",
+    "platos": [
+      {
+        "id": "bebidas-coca-cola-1-5-litros",
+        "nombre": "Coca-Cola 1,5 litros",
+        "descripcion": "Común o Zero",
+        "precio": 12000,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-gaseosa-1-5-litros",
+        "nombre": "Gaseosa 1,5 litros",
+        "descripcion": "Línea Pepsi",
+        "precio": 9500,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-gaseosa",
+        "nombre": "Gaseosa",
+        "descripcion": "",
+        "precio": 4500,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-agua",
+        "nombre": "Agua",
+        "descripcion": "Con o sin gas",
+        "precio": 4500,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-agua-saborizada",
+        "nombre": "Agua saborizada",
+        "descripcion": "",
+        "precio": 4500,
+        "foto": "",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-stella-artois",
+        "nombre": "Stella Artois",
+        "descripcion": "710 cc",
+        "precio": 11000,
+        "foto": "bebidas-stella-artois.webp",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-heineken-1-litro",
+        "nombre": "Heineken 1 litro",
+        "descripcion": "",
+        "precio": 12000,
+        "foto": "bebidas-heineken-1-litro.webp",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-heineken-porron",
+        "nombre": "Heineken porrón",
+        "descripcion": "330 ml",
+        "precio": 7000,
+        "foto": "bebidas-heineken-porron.webp",
+        "disponible": true
+      },
+      {
+        "id": "bebidas-patagonia-amber-lager",
+        "nombre": "Patagonia Amber Lager",
+        "descripcion": "710 cc",
+        "precio": 11000,
+        "foto": "bebidas-patagonia-amber-lager.webp",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": "cafeteria",
+    "nombre": "Cafetería",
+    "nota": "",
+    "platos": [
+      {
+        "id": "cafeteria-cafe-en-pocillo",
+        "nombre": "Café en pocillo",
+        "descripcion": "",
+        "precio": 4000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "cafeteria-cafe-en-jarrito",
+        "nombre": "Café en jarrito",
+        "descripcion": "",
+        "precio": 5000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "cafeteria-cafe-en-pocillo-con-crema",
+        "nombre": "Café en pocillo con crema",
+        "descripcion": "",
+        "precio": 5000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "cafeteria-cafe-en-jarrito-con-crema",
+        "nombre": "Café en jarrito con crema",
+        "descripcion": "",
+        "precio": 6000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "cafeteria-te",
+        "nombre": "Té",
+        "descripcion": "",
+        "precio": 2000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      }
+    ]
+  },
+  {
+    "id": "descorche",
+    "nombre": "Descorche",
+    "nota": "",
+    "platos": [
+      {
+        "id": "descorche-descorche-de-vino",
+        "nombre": "Descorche de vino",
+        "descripcion": "",
+        "precio": 10000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      },
+      {
+        "id": "descorche-descorche-de-champagne",
+        "nombre": "Descorche de champagne",
+        "descripcion": "",
+        "precio": 19000,
+        "foto": "",
+        "disponible": true,
+        "soloSalon": true
+      }
+    ]
+  },
+  {
+    "id": "servicio",
+    "nombre": "Servicio de mesa",
+    "nota": "",
+    "platos": [
+      {
+        "id": "servicio-servicio-de-mesa",
+        "nombre": "Servicio de mesa",
+        "descripcion": "",
+        "precio": 2500,
+        "foto": "servicio-servicio-de-mesa.webp",
+        "disponible": true,
+        "soloSalon": true
+      }
+    ]
+  }
+]
