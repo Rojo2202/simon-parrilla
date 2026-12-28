@@ -12,9 +12,9 @@ function Promos() {
         </div>
       </div>
       <div className="promo">
-        <strong>{local.descuentoEfectivoPedidos}%<small>off</small></strong>
+        <strong>{local.descuentoEfectivoTakeAway}%<small>off</small></strong>
         <div>
-          <p>Delivery y take away</p>
+          <p>Take away</p>
           <a href="#menu">Hacer un pedido</a>
         </div>
       </div>

@@ -28,7 +28,7 @@ function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
     window.open(linkDeWhatsapp(items, datos), '_blank', 'noopener')
   }
 
-  const { subtotal, descuento, total } = calcularTotales(items, datos.pago)
+  const { subtotal, descuento, total } = calcularTotales(items, datos)
   const esDelivery = datos.entrega === 'delivery'
   const estado = estadoDelLocal()
 
@@ -65,7 +65,7 @@ function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
 
           <fieldset>
             <legend>Pago</legend>
-            <label><input type="radio" name="pago" value="efectivo" checked={datos.pago === 'efectivo'} onChange={cambiarDato} /> Efectivo ({local.descuentoEfectivoPedidos}% off)</label>
+            <label><input type="radio" name="pago" value="efectivo" checked={datos.pago === 'efectivo'} onChange={cambiarDato} /> Efectivo{!esDelivery && ` (${local.descuentoEfectivoTakeAway}% off)`}</label>
             <label><input type="radio" name="pago" value="otro" checked={datos.pago === 'otro'} onChange={cambiarDato} /> Otro medio</label>
           </fieldset>
 

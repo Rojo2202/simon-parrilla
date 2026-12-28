@@ -5,7 +5,7 @@
   "direccion": "Mercedes 3088, Villa Devoto",
   "mapa": "https://maps.app.goo.gl/jQtKupyv7X4541xX9",
   "instagram": "https://www.instagram.com/simon.parrilla.devoto/",
-  "descuentoEfectivoPedidos": 10,
+  "descuentoEfectivoTakeAway": 10,
   "descuentoEfectivoSalon": 15,
   "horarios": {
     "texto": "Martes a domingos",
