@@ -74,7 +74,7 @@
         "descripcion": "A la parrilla",
         "precio": 32000,
         "foto": "parrilla-salmon-grille.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -304,7 +304,7 @@
         "descripcion": "Con fritas, puré o ensalada mixta",
         "precio": 23000,
         "foto": "mediodia-asado.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -313,7 +313,7 @@
         "descripcion": "Con fritas, puré o ensalada mixta",
         "precio": 23000,
         "foto": "mediodia-matambrito-de-cerdo.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -322,7 +322,7 @@
         "descripcion": "Con fritas, puré o ensalada mixta",
         "precio": 26000,
         "foto": "mediodia-bife-de-chorizo.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -331,7 +331,7 @@
         "descripcion": "Al horno, con mozzarella, tomate y papas españolas",
         "precio": 24000,
         "foto": "mediodia-milanesa-de-peceto-natural.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -340,7 +340,7 @@
         "descripcion": "Salsa rosa, mixta, fileto o bolognesa",
         "precio": 22000,
         "foto": "mediodia-fucciles-al-fierrito.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -349,7 +349,7 @@
         "descripcion": "Con papas cubé",
         "precio": 24000,
         "foto": "mediodia-pechuguitas-de-pollo-a-la-mostaza-y-miel.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       }
     ]
@@ -981,7 +981,7 @@
         "descripcion": "",
         "precio": 10000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1378,7 +1378,7 @@
         "descripcion": "",
         "precio": 4000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1387,7 +1387,7 @@
         "descripcion": "",
         "precio": 5000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1396,7 +1396,7 @@
         "descripcion": "",
         "precio": 5000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1405,7 +1405,7 @@
         "descripcion": "",
         "precio": 6000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1414,7 +1414,7 @@
         "descripcion": "",
         "precio": 2000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       }
     ]
@@ -1430,7 +1430,7 @@
         "descripcion": "",
         "precio": 10000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       },
       {
@@ -1439,7 +1439,7 @@
         "descripcion": "",
         "precio": 19000,
         "foto": "",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       }
     ]
@@ -1455,7 +1455,7 @@
         "descripcion": "",
         "precio": 2500,
         "foto": "servicio-servicio-de-mesa.webp",
-        "disponible": true,
+        "disponible": false,
         "soloSalon": true
       }
     ]
