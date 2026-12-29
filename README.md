@@ -1,6 +1,6 @@
 # Simón Parrilla
 
-Propuesta de página web para Simón Parrilla (todavía no es la página oficial): menú y pedidos por WhatsApp. React con Vite.
+Página web de Simón Parrilla (https://simonparrilla.com.ar): menú y pedidos por WhatsApp. React con Vite.
 
 ```
 npm install
@@ -22,7 +22,3 @@ Cada plato tiene:
 ## Cambiar datos del local: `src/data/local.json`
 
 WhatsApp, teléfono, dirección, horarios, feriados cerrados y lunes que abre.
-
-## Cuando sea la página oficial
-
-Borrar la línea `noindex` de `index.html` para que aparezca en Google.
