@@ -29,7 +29,6 @@ function Info() {
           <a href={local.instagram} target="_blank" rel="noreferrer">Instagram</a>
         </div>
       </div>
-      <p className="info__legal">Beber con moderación. Prohibida su venta a menores de 18 años.</p>
     </footer>
   )
 }
