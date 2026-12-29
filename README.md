@@ -21,7 +21,7 @@ Cada plato tiene:
 
 ## Cambiar datos del local: `src/data/local.json`
 
-WhatsApp, teléfono, dirección, descuentos, horarios, feriados cerrados y lunes que abre.
+WhatsApp, teléfono, dirección, horarios, feriados cerrados y lunes que abre.
 
 ## Cuando sea la página oficial
 

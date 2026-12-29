@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { calcularTotales, linkDeWhatsapp, pesos } from '../pedido'
+import { calcularTotal, linkDeWhatsapp, pesos } from '../pedido'
 import { estadoDelLocal } from '../horario'
-import local from '../data/local.json'
 import Cantidad from './Cantidad'
 
 function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
@@ -28,7 +27,6 @@ function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
     window.open(linkDeWhatsapp(items, datos), '_blank', 'noopener')
   }
 
-  const { subtotal, descuento, total } = calcularTotales(items, datos)
   const esDelivery = datos.entrega === 'delivery'
   const estado = estadoDelLocal()
 
@@ -65,7 +63,7 @@ function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
 
           <fieldset>
             <legend>Pago</legend>
-            <label><input type="radio" name="pago" value="efectivo" checked={datos.pago === 'efectivo'} onChange={cambiarDato} /> Efectivo{!esDelivery && ` (${local.descuentoEfectivoTakeAway}% off)`}</label>
+            <label><input type="radio" name="pago" value="efectivo" checked={datos.pago === 'efectivo'} onChange={cambiarDato} /> Efectivo</label>
             <label><input type="radio" name="pago" value="otro" checked={datos.pago === 'otro'} onChange={cambiarDato} /> Otro medio</label>
           </fieldset>
 
@@ -81,17 +79,11 @@ function Carrito({ abierto, cerrar, items, cambiarCantidad, vaciar }) {
           )}
           <label className="campo">
             Aclaraciones (opcional)
-            <textarea name="notas" value={datos.notas} onChange={cambiarDato} rows="2" placeholder="Punto de la carne, salsa, gustos de helado" />
+            <textarea name="notas" value={datos.notas} onChange={cambiarDato} rows="2" placeholder="Punto de la carne, salsa, chorizo o morcilla" />
           </label>
 
           <dl className="carrito__totales">
-            {descuento > 0 && (
-              <>
-                <div><dt>Subtotal</dt><dd>{pesos(subtotal)}</dd></div>
-                <div><dt>Descuento en efectivo</dt><dd>-{pesos(descuento)}</dd></div>
-              </>
-            )}
-            <div className="carrito__total"><dt>Total</dt><dd>{pesos(total)}</dd></div>
+            <div className="carrito__total"><dt>Total</dt><dd>{pesos(calcularTotal(items))}</dd></div>
           </dl>
           {esDelivery && <p className="carrito__aviso">El costo de envío te lo confirman por WhatsApp.</p>}
           {!estado.abierto && <p className="carrito__aviso">{estado.texto}. Podés mandar el pedido igual y te responden al abrir.</p>}

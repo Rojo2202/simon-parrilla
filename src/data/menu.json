@@ -695,7 +695,7 @@
   },
   {
     "id": "noquis",
-    "nombre": "Ñoquis del 29",
+    "nombre": "Ñoquis",
     "nota": "",
     "platos": [
       {
@@ -990,7 +990,7 @@
         "descripcion": "De dulce de leche y chocolate, con helado de vainilla, galletitas Oreo trituradas y frutos rojos. Por Ezequiel",
         "precio": 12000,
         "foto": "postres-volcan-duo.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "postres-volcan-de-chocolate",
@@ -998,7 +998,7 @@
         "descripcion": "Con helado de vainilla y salsa de frutos rojos",
         "precio": 12000,
         "foto": "postres-volcan-de-chocolate.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "postres-blancanieves",
@@ -1006,7 +1006,7 @@
         "descripcion": "Frutillas, crema, helado de americana y salsa de frutos rojos",
         "precio": 12000,
         "foto": "postres-blancanieves.webp",
-        "disponible": true,
+        "disponible": false,
         "recomendado": true
       }
     ]
@@ -1022,7 +1022,7 @@
         "descripcion": "Mousse de chocolate, helado de pistacho y salsa de frutos rojos",
         "precio": 12000,
         "foto": "copas-dulce-primavera.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-uno-uno",
@@ -1030,7 +1030,7 @@
         "descripcion": "Mousse, helado de americana, dulce de leche y nueces",
         "precio": 10000,
         "foto": "copas-uno-uno.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-ron-ron",
@@ -1038,7 +1038,7 @@
         "descripcion": "Mousse, helado de dulce de leche, merengue y nueces",
         "precio": 10000,
         "foto": "copas-ron-ron.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-tentacion",
@@ -1046,7 +1046,7 @@
         "descripcion": "Crema, helado de dulce de leche, Oreo y dulce de leche",
         "precio": 10000,
         "foto": "",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-helado-de-1-bocha",
@@ -1054,7 +1054,7 @@
         "descripcion": "Chocolate, dulce de leche o americana",
         "precio": 5000,
         "foto": "copas-helado-de-1-bocha.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-helado-de-2-bochas",
@@ -1062,7 +1062,7 @@
         "descripcion": "Chocolate, dulce de leche o americana",
         "precio": 7000,
         "foto": "copas-helado-de-2-bochas.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "copas-postre-indio",
@@ -1070,7 +1070,7 @@
         "descripcion": "Charlotte, helado de chocolate, crema y cerezas",
         "precio": 10000,
         "foto": "copas-postre-indio.webp",
-        "disponible": true
+        "disponible": false
       }
     ]
   },
@@ -1276,7 +1276,7 @@
         "descripcion": "Extra Brut",
         "precio": 17000,
         "foto": "espumantes-norton-cosecha-especial.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "espumantes-maria-codorniu",
@@ -1284,7 +1284,7 @@
         "descripcion": "Extra Brut",
         "precio": 19000,
         "foto": "espumantes-maria-codorniu.webp",
-        "disponible": true
+        "disponible": false
       }
     ]
   },
@@ -1339,7 +1339,7 @@
         "descripcion": "710 cc",
         "precio": 11000,
         "foto": "bebidas-stella-artois.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "bebidas-heineken-1-litro",
@@ -1347,7 +1347,7 @@
         "descripcion": "",
         "precio": 12000,
         "foto": "bebidas-heineken-1-litro.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "bebidas-heineken-porron",
@@ -1355,7 +1355,7 @@
         "descripcion": "330 ml",
         "precio": 7000,
         "foto": "bebidas-heineken-porron.webp",
-        "disponible": true
+        "disponible": false
       },
       {
         "id": "bebidas-patagonia-amber-lager",
@@ -1363,7 +1363,7 @@
         "descripcion": "710 cc",
         "precio": 11000,
         "foto": "bebidas-patagonia-amber-lager.webp",
-        "disponible": true
+        "disponible": false
       }
     ]
   },

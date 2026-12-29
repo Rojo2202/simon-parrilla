@@ -5,18 +5,11 @@ export function pesos(numero) {
 }
 
 // items: [{ plato, cantidad }]
-// El descuento es solo para take away pagando en efectivo. En delivery no hay.
-export function calcularTotales(items, { entrega, pago } = {}) {
-  const subtotal = items.reduce((suma, item) => suma + item.plato.precio * item.cantidad, 0)
-  const tieneDescuento = entrega === 'retiro' && pago === 'efectivo'
-  const descuento = tieneDescuento
-    ? Math.round((subtotal * local.descuentoEfectivoTakeAway) / 100)
-    : 0
-  return { subtotal, descuento, total: subtotal - descuento }
+export function calcularTotal(items) {
+  return items.reduce((suma, item) => suma + item.plato.precio * item.cantidad, 0)
 }
 
 export function linkDeWhatsapp(items, datos) {
-  const { subtotal, descuento, total } = calcularTotales(items, datos)
   const esDelivery = datos.entrega === 'delivery'
 
   const lineas = [
@@ -27,9 +20,7 @@ export function linkDeWhatsapp(items, datos) {
         `${cantidad} x ${plato.nombre} (${plato.categoria}): ${pesos(plato.precio * cantidad)}`,
     ),
     '',
-    descuento > 0 && `Subtotal: ${pesos(subtotal)}`,
-    descuento > 0 && `Descuento en efectivo: -${pesos(descuento)}`,
-    `*Total: ${pesos(total)}*${esDelivery ? ' + envío' : ''}`,
+    `*Total: ${pesos(calcularTotal(items))}*${esDelivery ? ' + envío' : ''}`,
     '',
     `Nombre: ${datos.nombre}`,
     esDelivery ? `Delivery a: ${datos.direccion}` : 'Retiro en el local',
